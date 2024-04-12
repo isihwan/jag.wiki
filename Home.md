@@ -1,2 +1,2 @@
-Welcome to the jag wiki!
+Welcome to the JAG wiki!
 JAG is Just Asynchronous Getter for Android.
